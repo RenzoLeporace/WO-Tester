@@ -8,6 +8,10 @@
 
 WO Tester descubre los datos y escenarios del juego, ejecuta pruebas con perfiles aislados y entrega evidencia de errores, bloqueos y cobertura pendiente. Se descarga y actualiza por separado de WO Definitive.
 
+## Uso de IA
+
+Se utilizó IA (Codex) como apoyo durante el desarrollo para implementar y depurar funcionalidades y ampliar la cobertura de pruebas. El alcance y los criterios de revisión se definen para cada versión; los informes producidos por la herramienta permiten verificar el resultado y sus límites.
+
 ## Empezar
 
 1. Descargá **WO-Tester-Windows.zip** desde [Releases](https://github.com/FedericoViceconte/WO-Tester/releases/latest).
